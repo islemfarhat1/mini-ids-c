@@ -1,0 +1,4 @@
+serveur
+agent
+*.o
+ids_alerts.log
